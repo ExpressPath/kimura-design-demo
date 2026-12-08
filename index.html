@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="ja" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<title>木村歯科医院（非公式のデザイン提案）</title>
+<meta name="description" content="木村歯科医院の以前の公式サイトの文章と写真をもとにした、非公式のデザイン提案（デモ）です。医院とは関係ありません。">
+<meta name="theme-color" content="#f6f8f7">
+<link rel="preload" as="image" href="img/building.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Shippori+Mincho+B1:wght@500;700;800&display=swap">
+<script>document.documentElement.className = "js";</script>
+<style>
+:root{
+  --bg:#f6f8f7;--bg2:#e9f0ef;--card:#fff;--ink:#12303a;--mut:#5b6f75;--rule:#d5e0df;
+  --sea:#1f6f86;--seaL:#d7eaf0;--gum:#d9776a;--gumL:#f6ddd8;--bone:#efe6d2;--deep:#0d2229;
+  --f-mi:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
+  --f-go:"BIZ UDPGothic","Hiragino Sans","Yu Gothic",sans-serif;
+  --hd:66px;--pad:max(20px,4.5vw);--max:1160px;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:var(--hd)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-go);font-size:17px;line-height:1.95;letter-spacing:.03em;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--sea);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(var(--pad),env(safe-area-inset-right))}
+.sec{padding-block:clamp(84px,11vw,148px)}
+.lab{display:flex;align-items:center;gap:.8rem;font-size:.8rem;font-weight:700;letter-spacing:.22em;color:var(--sea);margin:0 0 1.1rem}
+.lab::before{content:"";width:34px;height:9px;flex:none;background:linear-gradient(90deg,currentColor 1px,transparent 1px) 0 100%/6px 9px repeat-x,linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat}
+.h2{font-family:var(--f-mi);font-weight:700;font-size:clamp(1.75rem,3.9vw,2.75rem);line-height:1.45;letter-spacing:.06em;margin:0;text-wrap:balance}
+.lead{color:var(--mut);margin:1.1rem 0 0;max-width:36em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.7em;min-height:56px;padding:0 1.6em;border:1px solid var(--ink);background:var(--ink);color:#fff;text-decoration:none;font-weight:700;letter-spacing:.08em;cursor:pointer;transition:background .3s,border-color .3s,color .3s}
+.btn svg{width:19px;height:19px;flex:none}
+@media (hover:hover){.btn:hover{background:var(--sea);border-color:var(--sea)}}
+.btn.ln{background:transparent;color:var(--ink)}
+@media (hover:hover){.btn.ln:hover{background:var(--ink);color:#fff}}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto;z-index:50;height:calc(var(--hd) + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);background:rgba(246,248,247,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+.hd.sc{border-bottom-color:var(--rule)}
+.hd-in{height:var(--hd);display:flex;align-items:center;gap:1.4rem;max-width:1440px;margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(calc(var(--pad) - 10px),env(safe-area-inset-right))}
+.logo{display:flex;flex-direction:column;line-height:1.2;text-decoration:none;margin-right:auto}
+.logo small{font-size:.66rem;letter-spacing:.2em;color:var(--mut);font-weight:700}
+.logo b{font-family:var(--f-mi);font-weight:800;font-size:1.3rem;letter-spacing:.14em}
+.hnav{display:flex;gap:1.5rem;font-size:.88rem}
+.hnav a{text-decoration:none;position:relative;padding:.3rem 0}
+.hnav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s}
+@media (hover:hover){.hnav a:hover::after{transform:scaleX(1);transform-origin:left}}
+.htel{display:flex;align-items:center;gap:.45rem;text-decoration:none;font-weight:700;font-size:1.02rem;letter-spacing:.06em}
+.htel svg{width:18px;height:18px;color:var(--sea)}
+.burger{width:46px;height:46px;border:0;background:none;cursor:pointer;display:grid;place-items:center;margin-left:.2rem}
+.burger i{display:block;width:24px;height:1.5px;background:var(--ink);position:relative}
+.burger i::before,.burger i::after{content:"";position:absolute;left:0;width:24px;height:1.5px;background:var(--ink)}
+.burger i::before{top:-7px}.burger i::after{top:7px;width:16px}
+@media (max-width:1040px){.hnav{display:none}}
+@media (max-width:560px){.htel span{display:none}.htel{width:44px;height:44px;justify-content:center}.htel svg{width:22px;height:22px}}
+
+/* menu */
+.np{position:fixed;inset:0;z-index:80;background:var(--deep);color:#e8f1f2;display:flex;flex-direction:column;visibility:hidden;opacity:0;transition:opacity .4s,visibility 0s .4s;overflow-y:auto;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.np.open{visibility:visible;opacity:1;transition:opacity .4s}
+.np-top{height:var(--hd);display:flex;align-items:center;justify-content:space-between;max-width:1440px;width:100%;margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(calc(var(--pad) - 10px),env(safe-area-inset-right))}
+.np-top b{font-family:var(--f-mi);font-size:1.3rem;letter-spacing:.14em}
+.np-x{width:46px;height:46px;border:0;background:none;cursor:pointer;position:relative}
+.np-x::before,.np-x::after{content:"";position:absolute;left:11px;top:22px;width:24px;height:1.5px;background:#e8f1f2;transform:rotate(45deg)}
+.np-x::after{transform:rotate(-45deg)}
+.np > .wrap{width:100%;flex:1;display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(32px,6vw,96px);align-content:center;padding-block:28px 48px}
+.np ol{list-style:none;margin:0;padding:0;counter-reset:n}
+.np li{counter-increment:n;border-bottom:1px solid rgba(232,241,242,.14)}
+.np li a{display:flex;align-items:baseline;gap:1.2rem;padding:.75rem 0;text-decoration:none;font-family:var(--f-mi);font-weight:700;font-size:clamp(1.2rem,2.4vw,1.6rem);letter-spacing:.08em;transform:translateY(16px);opacity:0;transition:transform .6s cubic-bezier(.2,.7,.2,1),opacity .6s,color .3s}
+.np li a::before{content:counter(n,decimal-leading-zero);font-family:var(--f-go);font-size:.75rem;color:#8fb5bf;letter-spacing:.1em}
+.np.open li a{transform:none;opacity:1}
+.np.open li:nth-child(2) a{transition-delay:.04s}.np.open li:nth-child(3) a{transition-delay:.08s}.np.open li:nth-child(4) a{transition-delay:.12s}.np.open li:nth-child(5) a{transition-delay:.16s}.np.open li:nth-child(6) a{transition-delay:.2s}.np.open li:nth-child(7) a{transition-delay:.24s}.np.open li:nth-child(8) a{transition-delay:.28s}
+@media (hover:hover){.np li a:hover{color:#9fd3e0}}
+.np-side{font-size:.95rem;line-height:1.9;color:#bcd0d4}
+.np-side .tel{display:block;font-family:var(--f-mi);font-size:clamp(1.8rem,3.6vw,2.4rem);font-weight:800;letter-spacing:.06em;color:#fff;text-decoration:none;margin:.2rem 0 1rem}
+.np-side table{border-collapse:collapse;width:100%;font-size:.88rem;margin-top:1rem}
+.np-side th,.np-side td{border-bottom:1px solid rgba(232,241,242,.14);padding:.45rem 0;text-align:left;font-weight:400}
+@media (max-width:760px){.np > .wrap{grid-template-columns:1fr;align-content:start}}
+
+/* hero */
+.hero{padding-top:calc(var(--hd) + env(safe-area-inset-top,0px) + clamp(28px,6vw,80px));padding-bottom:clamp(64px,9vw,120px);position:relative}
+.hero-g{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(36px,6vw,88px);align-items:center}
+.hero-k{font-size:.86rem;letter-spacing:.24em;color:var(--sea);font-weight:700;margin:0 0 1.4rem}
+.h1{font-family:var(--f-mi);font-weight:800;font-size:clamp(2.5rem,6.6vw,5.1rem);line-height:1.28;letter-spacing:.08em;margin:0}
+.h1 span{display:block}
+.h1 .ch{display:inline-block}
+.hero-t p.l{margin:1.6rem 0 0;max-width:30em;color:var(--mut)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.hero-facts{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin:2.2rem 0 0;padding:1.1rem 0 0;border-top:1px solid var(--rule);font-size:.9rem;color:var(--mut)}
+.hero-facts b{color:var(--ink);margin-right:.5em}
+.hero-ph{position:relative;max-width:520px;justify-self:end;width:100%}
+.hero-fr{position:relative;aspect-ratio:3/2;overflow:hidden;background:var(--bg2)}
+.hero-tr{display:flex;height:100%;will-change:transform}
+.hero-sl{flex:0 0 100%;height:100%;overflow:hidden}
+.hero-sl img{width:100%;height:100%;object-fit:cover}
+.hero-cap{display:flex;align-items:center;gap:1rem;margin-top:1rem;font-size:.82rem;color:var(--mut)}
+.hero-no{font-family:var(--f-mi);font-weight:700;color:var(--ink);font-size:1rem;min-width:2ch}
+.hero-prog{display:flex;gap:6px;flex:1}
+.hero-prog button{flex:1;height:22px;border:0;background:none;padding:0;cursor:pointer;position:relative}
+.hero-prog button::before,.hero-prog b{content:"";position:absolute;left:0;right:0;top:10px;height:2px;background:var(--rule)}
+.hero-prog b{background:var(--ink);transform:scaleX(0);transform-origin:left}
+.hero-cap .t{min-width:7.5em;text-align:right}
+.scale{position:absolute;left:-26px;top:0;bottom:0;width:14px;background:linear-gradient(var(--ink),var(--ink)) 0 0/1px 100% no-repeat,repeating-linear-gradient(transparent 0 9px,var(--ink) 9px 10px) 0 0/7px 100% no-repeat;opacity:.5}
+@media (max-width:860px){
+  .hero-g{display:flex;flex-direction:column;align-items:stretch;gap:30px}
+  .hero-ph{order:-1;max-width:none;justify-self:auto}
+  .scale{display:none}
+}
+@media (min-width:561px) and (max-width:860px){.hero-ph{max-width:520px}}
+
+/* numbers */
+.nums{background:var(--card);border-block:1px solid var(--rule)}
+.nums .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.num{padding:clamp(30px,4vw,48px) clamp(14px,2vw,28px);border-left:1px solid var(--rule)}
+.num:first-child{border-left:0;padding-left:0}
+.num b{display:block;white-space:nowrap;font-family:var(--f-mi);font-weight:800;font-size:clamp(2rem,3.7vw,3.1rem);line-height:1.1;letter-spacing:.02em;color:var(--sea)}
+.num b small{font-size:.42em;margin-left:.15em;color:var(--ink);font-weight:700}
+.num b .pre{font-size:.42em;margin-right:.15em;color:var(--ink);font-weight:700}
+.num p{margin:.7rem 0 0;font-size:.88rem;line-height:1.7;color:var(--mut)}
+@media (max-width:820px){.nums .wrap{grid-template-columns:1fr 1fr}.num:nth-child(3){border-left:0;padding-left:0}.num:nth-child(n+3){border-top:1px solid var(--rule)}}
+
+/* policy */
+.pol{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:start}
+.pol-b p{margin:0 0 1.2em}
+.pol-b p:last-child{margin:0}
+.quote{font-family:var(--f-mi);font-weight:700;font-size:clamp(1.25rem,2.3vw,1.6rem);line-height:1.75;letter-spacing:.05em;border-left:3px solid var(--gum);padding-left:1.2rem;margin:0 0 1.6rem}
+@media (max-width:820px){.pol{grid-template-columns:1fr}}
+
+/* pocket */
+.pk{background:var(--bg2)}
+.pk-g{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(32px,6vw,90px);align-items:center;margin-top:clamp(36px,5vw,60px)}
+.pk-fig{background:var(--card);border:1px solid var(--rule);position:relative}
+.pk-fig svg{display:block;width:100%;height:auto}
+.pk-read{position:absolute;left:18px;top:14px;font-size:.78rem;color:var(--mut);letter-spacing:.1em}
+.pk-read b{display:block;font-family:var(--f-mi);font-size:1.7rem;color:var(--ink);letter-spacing:.04em;line-height:1.3}
+.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--ink);position:relative}
+.seg button{border:0;background:none;min-height:52px;cursor:pointer;font-weight:700;font-size:.9rem;position:relative;z-index:1;transition:color .35s;padding:0 .3rem;line-height:1.35}
+.seg button[aria-pressed="true"]{color:#fff}
+.seg .bar{position:absolute;top:0;bottom:0;left:0;background:var(--ink);transition:transform .5s cubic-bezier(.3,.8,.2,1),width .5s}
+.pk-t{margin-top:1.8rem;min-height:12.5em}
+.pk-t h3{font-family:var(--f-mi);font-size:1.5rem;letter-spacing:.06em;margin:0 0 .6rem}
+.pk-t p{margin:0 0 .8em}
+.pk-t .tag{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;color:var(--gum);border:1px solid currentColor;padding:.1em .7em;margin-bottom:.8rem}
+@media (max-width:860px){.pk-g{grid-template-columns:1fr}.pk-t{min-height:0}}
+@media (max-width:420px){.seg button{font-size:.8rem}}
+
+/* check */
+.ck-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.ck{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.ck li{border-bottom:1px solid var(--rule)}
+.ck button{display:flex;align-items:center;gap:1rem;width:100%;text-align:left;border:0;background:none;padding:1rem .2rem;cursor:pointer;font-size:1.02rem;line-height:1.6}
+.ck .bx{width:26px;height:26px;flex:none;border:1.5px solid var(--ink);display:grid;place-items:center;transition:background .25s,border-color .25s}
+.ck .bx svg{width:16px;height:16px;color:#fff;opacity:0;transform:scale(.4);transition:opacity .25s,transform .3s cubic-bezier(.3,1.6,.5,1)}
+.ck button[aria-pressed="true"] .bx{background:var(--gum);border-color:var(--gum)}
+.ck button[aria-pressed="true"] .bx svg{opacity:1;transform:none}
+.ck-res{margin-top:1.6rem;display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+.ck-n{font-family:var(--f-mi);font-weight:800;font-size:2.6rem;line-height:1;color:var(--gum)}
+.ck-n small{font-size:.45em;color:var(--mut);margin-left:.2em}
+.ck-msg{flex:1;min-width:14em;margin:0;font-size:.98rem;transition:opacity .4s}
+.ck-msg[data-on="0"]{opacity:.45}
+@media (max-width:860px){.ck-g{grid-template-columns:1fr}}
+
+/* flow */
+.fl{background:var(--deep);color:#e6eff0;overflow-x:clip}
+.fl .lab{color:#8fc9d8}
+.fl .lead{color:#a9c0c5}
+.fl-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);margin-top:clamp(36px,5vw,60px)}
+.steps{list-style:none;margin:0;padding:0 0 0 34px;position:relative;counter-reset:s}
+.steps .ln{position:absolute;left:8px;top:14px;bottom:14px;width:1px;background:#8fc9d8;transform-origin:top}
+.steps li{position:relative;padding:0 0 1.5rem;counter-increment:s}
+.steps li:last-child{padding-bottom:0}
+.steps li::before{content:"";position:absolute;left:-31px;top:.55em;width:11px;height:11px;border-radius:50%;background:var(--deep);border:1.5px solid #8fc9d8}
+.steps b{display:block;font-family:var(--f-mi);font-size:1.2rem;letter-spacing:.05em}
+.steps small{display:block;color:#a9c0c5;font-size:.86rem}
+.steps .k{font-size:.76rem;letter-spacing:.14em;color:#8fc9d8}
+.brk{position:absolute;right:30px;border:1.5px solid #8fc9d8;border-left:0;width:18px}
+.brk span{position:absolute;left:calc(100% + 10px);top:50%;transform:translateY(-50%);writing-mode:vertical-rl;font-family:var(--f-mi);font-weight:700;letter-spacing:.3em;color:#8fc9d8;font-size:.95rem;white-space:nowrap}
+.fl-box{padding-right:64px;position:relative}
+.fl-t p{margin:0 0 1.1em;color:#d0dfe1}
+.fl-t ul{margin:1.2rem 0;padding:0;list-style:none;border-top:1px solid rgba(232,241,242,.16)}
+.fl-t li{padding:.75rem 0;border-bottom:1px solid rgba(232,241,242,.16)}
+.fl-t .pct{font-family:var(--f-mi);font-weight:800;font-size:clamp(3rem,6vw,4.6rem);line-height:1;color:#fff;margin:0 0 .3rem}
+.pct small{font-size:.4em;margin-left:.1em}
+@media (max-width:860px){.fl-g{grid-template-columns:1fr}}
+
+/* care */
+.stg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(36px,5vw,56px);border-top:1px solid var(--ink)}
+.stg div{padding:1.4rem clamp(14px,2vw,26px) 1.6rem;border-left:1px solid var(--rule)}
+.stg div:first-child{border-left:0;padding-left:0}
+.stg b{display:block;font-family:var(--f-mi);font-size:1.25rem;letter-spacing:.05em}
+.stg small{display:block;color:var(--sea);font-weight:700;font-size:.85rem;margin:.2rem 0 .7rem}
+.stg p{margin:0;font-size:.95rem}
+@media (max-width:820px){.stg{grid-template-columns:1fr}.stg div{border-left:0;padding-left:0;border-bottom:1px solid var(--rule)}}
+.pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);margin-top:clamp(64px,8vw,110px);align-items:start}
+.bars{margin:1.4rem 0 0}
+.bars div{margin-bottom:1.4rem}
+.bars dt{font-size:.95rem;display:flex;justify-content:space-between;gap:1rem}
+.bars dt b{font-family:var(--f-mi);font-size:1.5rem;color:var(--sea)}
+.bars dd{margin:.4rem 0 0;height:12px;background:var(--bg2);position:relative;overflow:hidden}
+.bars dd i{position:absolute;inset:0 auto 0 0;background:var(--sea);transform-origin:left}
+.sp{border-top:1px solid var(--rule);margin-top:1rem}
+.sp div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:1rem;padding:1rem 0;border-bottom:1px solid var(--rule)}
+.sp b{font-family:var(--f-mi);font-size:1.1rem}
+.sp p{margin:0;font-size:.95rem}
+@media (max-width:820px){.pc{grid-template-columns:1fr}.sp div{grid-template-columns:1fr;gap:.2rem}}
+
+/* habits */
+.hb{background:var(--card);border-block:1px solid var(--rule)}
+.hb-l{list-style:none;margin:clamp(36px,5vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--ink)}
+.hb-l li{padding:1.2rem clamp(12px,1.6vw,22px) 0;border-left:1px solid var(--rule)}
+.hb-l li:first-child{border-left:0;padding-left:0}
+.hb-l b{display:block;font-family:var(--f-mi);font-size:1.35rem;letter-spacing:.06em;margin-bottom:.5rem}
+.hb-l p{margin:0;font-size:.9rem;line-height:1.85;color:var(--mut)}
+.hb-n{margin:clamp(36px,5vw,56px) 0 0;padding:1.3rem 1.4rem;background:var(--gumL);font-size:.98rem}
+.hb-n b{font-family:var(--f-mi);font-size:1.1rem;display:block;margin-bottom:.2rem}
+@media (max-width:980px){.hb-l{grid-template-columns:1fr 1fr}.hb-l li{border-left:0;padding-left:0;border-bottom:1px solid var(--rule);padding-bottom:1.2rem}.hb-l li:nth-child(even){padding-left:clamp(14px,3vw,28px);border-left:1px solid var(--rule)}}
+@media (max-width:520px){.hb-l{grid-template-columns:1fr}.hb-l li:nth-child(even){padding-left:0;border-left:0}}
+
+/* implant */
+.im{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(36px,6vw,96px);align-items:start}
+.im-q{font-family:var(--f-mi);font-weight:700;font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.55;letter-spacing:.06em;margin:0}
+.im-q em{font-style:normal;background:linear-gradient(transparent 62%,var(--gumL) 62%)}
+.im-b p{margin:0 0 1.1em}
+.im-y{display:flex;gap:2.4rem;margin:1.6rem 0;padding:1.2rem 0;border-block:1px solid var(--rule)}
+.im-y b{display:block;font-family:var(--f-mi);font-size:1.9rem;line-height:1.2;color:var(--sea)}
+.im-y small{font-size:.84rem;color:var(--mut)}
+@media (max-width:860px){.im{grid-template-columns:1fr}}
+
+/* doctor */
+.dr{background:var(--bg2)}
+.dr-g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(36px,6vw,96px);align-items:start;margin-top:clamp(36px,5vw,60px)}
+.dr-ph{overflow:hidden;background:var(--card)}
+.dr-ph img{width:100%}
+.dr-nm{margin:1rem 0 0;font-size:.9rem;color:var(--mut)}
+.dr-nm b{font-family:var(--f-mi);font-size:1.5rem;color:var(--ink);letter-spacing:.12em;margin-left:.5rem}
+.dr-b > p{margin:0 0 1.1em}
+.tl{margin:2rem 0 0;border-top:1px solid var(--ink)}
+.tl div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--rule);font-size:.95rem}
+.tl dt{font-family:var(--f-mi);font-weight:700;color:var(--sea)}
+.tl dd{margin:0}
+.soc{margin:2rem 0 0;line-height:2.1;font-size:.92rem;color:var(--mut)}
+.soc b{color:var(--ink)}
+@media (max-width:860px){.dr-g{grid-template-columns:1fr}.dr-ph{max-width:460px}}
+
+/* hours & access */
+.tbl-w{overflow-x:auto;margin-top:clamp(32px,5vw,52px)}
+.hrs{width:100%;min-width:560px;border-collapse:collapse;text-align:center;background:var(--card)}
+.hrs th,.hrs td{border:1px solid var(--rule);padding:.9rem .4rem;font-weight:400}
+.hrs thead th{background:var(--ink);color:#fff;font-weight:700;border-color:var(--ink)}
+.hrs tbody th{text-align:left;padding-left:1rem;white-space:nowrap}
+.hrs tbody th b{display:block;font-family:var(--f-mi);font-size:1.1rem}
+.hrs td.o{color:var(--sea);font-size:1.3rem}
+.hrs td.x{color:#a5b3b6}
+.hrs-n{margin:.9rem 0 0;font-size:.92rem;color:var(--mut)}
+.ac{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);margin-top:clamp(56px,7vw,96px);align-items:start}
+.ac-d{margin:0;border-top:1px solid var(--ink)}
+.ac-d div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--rule)}
+.ac-d dt{font-weight:700}
+.ac-d dd{margin:0}
+.ac-tel{display:inline-block;font-family:var(--f-mi);font-weight:800;font-size:clamp(2rem,4vw,2.7rem);letter-spacing:.05em;text-decoration:none;line-height:1.2;margin:.2rem 0 .4rem}
+.st{list-style:none;margin:1.4rem 0 0;padding:0}
+.st li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-bottom:1px dashed var(--rule);font-size:.95rem}
+.st li b{font-family:var(--f-mi);color:var(--sea);white-space:nowrap}
+.map{aspect-ratio:4/3;background:var(--bg2);border:1px solid var(--rule)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+.ac-ph{margin-top:1.2rem;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ac-ph div{overflow:hidden;aspect-ratio:4/3}
+.ac-ph img{width:100%;height:100%;object-fit:cover}
+.ac-b{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+@media (max-width:860px){.ac{grid-template-columns:1fr}}
+
+/* footer */
+.ft{background:var(--deep);color:#bcd0d4;padding-block:56px calc(40px + env(safe-area-inset-bottom,0px));font-size:.88rem}
+.ft b{font-family:var(--f-mi);font-size:1.3rem;color:#fff;letter-spacing:.14em}
+.ft p{margin:.6rem 0 0}
+.ft .dis{margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid rgba(232,241,242,.14);font-size:.8rem;line-height:1.8;color:#8ea6ab}
+
+.js [data-rv]{opacity:0}
+@media (prefers-reduced-motion:reduce){.js [data-rv]{opacity:1}}
+</style>
+</head>
+<body>
+
+<header class="hd" id="hd">
+  <div class="hd-in">
+    <a class="logo" href="#top"><small>狭山ヶ丘・歯周病治療</small><b>木村歯科医院</b></a>
+    <nav class="hnav" aria-label="ページ内">
+      <a href="#policy">当院について</a><a href="#pocket">歯周病</a><a href="#flow">治療の流れ</a><a href="#care">メンテナンス</a><a href="#doctor">院長</a><a href="#hours">診療時間・アクセス</a>
+    </nav>
+    <a class="htel" href="tel:0429497335" aria-label="電話 04-2949-7335"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span>04-2949-7335</span></a>
+    <button class="burger" id="burger" aria-label="メニュー" aria-expanded="false" aria-controls="np"><i></i></button>
+  </div>
+</header>
+
+<div class="np" id="np" role="dialog" aria-modal="true" aria-label="メニュー">
+  <div class="np-top"><b>木村歯科医院</b><button class="np-x" id="npX" aria-label="閉じる"></button></div>
+  <div class="wrap">
+    <ol>
+      <li><a href="#top">トップ</a></li>
+      <li><a href="#policy">当院について</a></li>
+      <li><a href="#pocket">歯周病について</a></li>
+      <li><a href="#check">自覚症状</a></li>
+      <li><a href="#flow">治療の流れ</a></li>
+      <li><a href="#care">メンテナンス</a></li>
+      <li><a href="#implant">インプラント治療</a></li>
+      <li><a href="#doctor">院長紹介</a></li>
+      <li><a href="#hours">診療時間・アクセス</a></li>
+    </ol>
+    <div class="np-side">
+      お電話
+      <a class="tel" href="tel:0429497335">04-2949-7335</a>
+      〒359-1161 埼玉県所沢市狭山ケ丘1-3005-15<br>西武池袋線 狭山ヶ丘駅から徒歩4分
+      <table>
+        <tr><th>午前</th><td>9:15〜12:30</td></tr>
+        <tr><th>午後</th><td>14:30〜18:30</td></tr>
+        <tr><th>休診日</th><td>木曜・日曜・祝日</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-g">
+    <div class="hero-t">
+      <p class="hero-k">全ての歯周病の方へ</p>
+      <h1 class="h1" data-split><span>極力、歯を</span><span>抜かずに。</span></h1>
+      <p class="l" data-rv>当院では歯周病治療をメインに行い、特に重度歯周炎治療に力を入れています。重度歯周炎では抜歯せざるを得ない歯も多々ありますが、極力歯を抜かずに治療することを心がけています。</p>
+      <div class="hero-cta" data-rv>
+        <a class="btn" href="tel:0429497335"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>04-2949-7335</a>
+        <a class="btn ln" href="#hours">診療時間を見る</a>
+      </div>
+      <p class="hero-facts" data-rv><span><b>診療</b>一般歯科・歯周病治療</span><span><b>休診</b>木・日・祝</span><span><b>駅</b>狭山ヶ丘駅から徒歩4分</span></p>
+    </div>
+    <div class="hero-ph" id="heroPh">
+      <div class="scale" aria-hidden="true"></div>
+      <div class="hero-fr">
+        <div class="hero-tr" id="heroTrack">
+          <div class="hero-sl" data-t="医院の外観"><img src="img/building.webp" width="518" height="300" alt="木村歯科医院の建物と看板" fetchpriority="high"></div>
+          <div class="hero-sl" data-t="診療室"><img src="img/room.webp" width="480" height="205" alt="木村歯科医院の診療室" loading="lazy"></div>
+          <div class="hero-sl" data-t="院長 木村喜保"><img src="img/director.webp" width="575" height="431" alt="院長 木村喜保" loading="lazy"></div>
+        </div>
+      </div>
+      <div class="hero-cap"><span class="hero-no" id="heroNo">01</span><div class="hero-prog" id="heroProg"><button aria-label="1枚目"><b></b></button><button aria-label="2枚目"><b></b></button><button aria-label="3枚目"><b></b></button></div><span class="t" id="heroT">医院の外観</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="nums" aria-label="数字で見る当院">
+  <div class="wrap">
+    <div class="num" data-rv><b><span data-num="50">50</span><small>歳</small></b><p>患者様の平均年齢。ほとんどの方が歯周病に罹患しています。</p></div>
+    <div class="num" data-rv><b><span class="pre">約</span><span data-num="1000">1,000</span><small>名</small></b><p>重度歯周炎の治療を終え、メンテナンスで定期的に通院されている方。</p></div>
+    <div class="num" data-rv><b><span class="pre">約</span><span data-num="95">95</span><small>%</small></b><p>歯周病治療のうち、外科処置を行わない保存的療法での治療の割合。</p></div>
+    <div class="num" data-rv><b><span data-num="1985" data-plain>1985</span><small>年</small></b><p>木村喜保が木村歯科医院の院長に。</p></div>
+  </div>
+</section>
+
+<section class="sec" id="policy">
+  <div class="wrap pol">
+    <div>
+      <p class="lab">当院について</p>
+      <h2 class="h2" data-split>もう一段上の歯周治療を<br>受けたい方へ</h2>
+    </div>
+    <div class="pol-b" data-rv>
+      <p class="quote">年齢とともに歯周病は悪化し、歯は抜けるものと諦めている方へ。</p>
+      <p>歯肉炎や軽度歯周炎は、歯ブラシとスケーリングで治ります。しかし、重度歯周炎は、これらの治療だけでは治りにくく、かつ再発しやすい疾患です。</p>
+      <p>年齢とともに歯周病は悪化し、歯は抜けるものと諦めている方、あるいは一生懸命ブラッシングしているのにも拘わらず、あまり歯肉の改善の見られない方、ぜひ当院を受診してみて下さい。</p>
+      <p>患者様の疾患程度は、歯肉炎から重度歯周炎まで様々です。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec pk" id="pocket">
+  <div class="wrap">
+    <p class="lab">歯周病について</p>
+    <h2 class="h2" data-split>歯周病は、歯を支える<br>組織が壊れていく病気です</h2>
+    <p class="lead" data-rv>歯の表面に付着したプラークの中の細菌により引き起こされる疾患で、大別すると歯肉炎と歯周炎に分けられます。40才以上の成人のほとんどの方が、程度の差はありますが歯周炎にかかっている可能性があります。</p>
+    <div class="pk-g">
+      <div class="pk-fig" data-rv>
+        <p class="pk-read" aria-live="polite">歯周ポケット<b id="pkMm">—</b></p>
+        <svg viewBox="0 0 420 400" role="img" aria-labelledby="pkSvgT"><title id="pkSvgT">歯と歯ぐき、歯を支える骨の断面</title>
+          <defs>
+            <clipPath id="clipBox"><rect width="420" height="400"/></clipPath>
+            <linearGradient id="gTooth" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#f7f4ec"/><stop offset="1" stop-color="#e9e3d4"/></linearGradient>
+          </defs>
+          <g clip-path="url(#clipBox)">
+            <g id="pkGum"><path id="pkGumP" d="M0 132 C50 126 100 128 128 140 C134 143 138 150 140 160 L150 400 L0 400Z M420 132 C370 126 320 128 292 140 C286 143 282 150 280 160 L270 400 L420 400Z" fill="#f0b5ab"/></g><g id="pkBone"><path d="M0 196 C40 190 90 194 128 206 L150 214 L156 262 L170 345 C175 375 190 392 210 394 C230 392 245 375 250 345 L264 262 L270 214 L292 206 C330 194 380 190 420 196 L420 480 L0 480Z" fill="#efe6d2"/><path d="M0 196 C40 190 90 194 128 206 L150 214 M420 196 C380 190 330 194 292 206 L270 214" fill="none" stroke="#c9b993" stroke-width="1.5"/>
+              <g fill="#e3d7bb"><circle cx="40" cy="250" r="4"/><circle cx="80" cy="300" r="3"/><circle cx="30" cy="350" r="5"/><circle cx="110" cy="340" r="3"/><circle cx="380" cy="260" r="4"/><circle cx="340" cy="320" r="3"/><circle cx="395" cy="360" r="5"/><circle cx="310" cy="270" r="3"/></g>
+            </g>
+            <path d="M132 40 C132 18 160 10 210 10 C260 10 288 18 288 40 L284 150 C282 175 276 205 268 250 L252 345 C248 372 232 388 210 388 C188 388 172 372 168 345 L152 250 C144 205 138 175 136 150Z" fill="url(#gTooth)" stroke="#bdb49d" stroke-width="1.5"/>
+            <path d="M136 150 C170 160 250 160 284 150" fill="none" stroke="#d8cfb7" stroke-width="1.2" stroke-dasharray="3 4"/>
+            <g id="pkCalc" opacity="0"><path d="M140 162 L146 236 L150 236 L144 162Z M280 162 L274 236 L270 236 L276 162Z" fill="#b8a46a"/></g>
+            <g id="pkProbe"><rect x="282" y="-60" width="4" height="214" rx="2" fill="#7d8b90"/><g stroke="#12303a" stroke-width="1.4"><line x1="279" x2="289" y1="145" y2="145"/><line x1="279" x2="289" y1="136" y2="136"/><line x1="279" x2="289" y1="127" y2="127"/><line x1="279" x2="289" y1="118" y2="118"/><line x1="279" x2="289" y1="109" y2="109"/><line x1="279" x2="289" y1="100" y2="100"/><line x1="279" x2="289" y1="91" y2="91"/></g><circle cx="284" cy="154" r="2.4" fill="#7d8b90"/></g>
+          </g>
+          <g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#5b6f75"><text x="16" y="120">歯ぐき（歯肉）</text><text x="16" y="232" id="pkBoneL">歯を支える骨</text><text x="203" y="300">歯</text></g>
+        </svg>
+      </div>
+      <div>
+        <div class="seg" id="segP" role="group" aria-label="歯周病の段階"><span class="bar" aria-hidden="true"></span>
+          <button data-v="0" aria-pressed="true">健康</button><button data-v="1" aria-pressed="false">歯肉炎</button><button data-v="2" aria-pressed="false">歯周炎</button><button data-v="3" aria-pressed="false">重度歯周病</button>
+        </div>
+        <div class="pk-t" id="pkT" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="check">
+  <div class="wrap ck-g">
+    <div>
+      <p class="lab">歯周病の自覚症状</p>
+      <h2 class="h2" data-split>じわじわと、<br>気づかないうちに</h2>
+      <p class="lead" data-rv>歯周病は急性症状としてすぐ自覚できる症状はなく、慢性症状でじわじわと進行する感染症です。次のような症状が感じられた場合は、歯周病の可能性があります。</p>
+    </div>
+    <div data-rv>
+      <ul class="ck" id="ck">
+        <li><button aria-pressed="false"><span class="bx"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg></span>歯肉の腫れや出血</button></li>
+        <li><button aria-pressed="false"><span class="bx"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg></span>歯と歯の間にすき間ができた</button></li>
+        <li><button aria-pressed="false"><span class="bx"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg></span>歯が動くようになり、硬いものが食べづらくなった</button></li>
+        <li><button aria-pressed="false"><span class="bx"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg></span>物を噛むと痛みがある</button></li>
+        <li><button aria-pressed="false"><span class="bx"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg></span>むし歯がないのに冷たい物がしみる</button></li>
+        <li><button aria-pressed="false"><span class="bx"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg></span>口臭がある</button></li>
+        <li><button aria-pressed="false"><span class="bx"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg></span>朝起きると口の中がネバネバする</button></li>
+      </ul>
+      <div class="ck-res">
+        <span class="ck-n" id="ckN" aria-live="polite">0<small>/ 7</small></span>
+        <p class="ck-msg" id="ckMsg" data-on="0">このような症状が感じられた場合は歯周病の可能性があるので、一度、検査をする事をお勧めします。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec fl" id="flow">
+  <div class="wrap">
+    <p class="lab">歯周病治療の流れ</p>
+    <h2 class="h2" data-split>外科処置に頼らない、<br>保存的療法が基本です</h2>
+    <div class="fl-g">
+      <div class="fl-box" data-rv>
+        <ol class="steps" id="steps"><span class="ln" aria-hidden="true"></span>
+          <li><span class="k">01</span><b>検査・診断と治療計画の立案</b></li>
+          <li><span class="k">02</span><b>歯周病基本治療</b><small>プラークコントロール・スケーリング・ルートプレーニング</small></li>
+          <li id="stA"><span class="k">03</span><b>再評価と治療計画の修正</b></li>
+          <li><span class="k">04</span><b>歯周外科治療・咬み合わせ治療</b></li>
+          <li><span class="k">05</span><b>再評価</b></li>
+          <li id="stB"><span class="k">06</span><b>メンテナンス</b></li>
+        </ol>
+        <span class="brk" id="brk" aria-hidden="true"><span>保存的療法</span></span>
+      </div>
+      <div class="fl-t" data-rv>
+        <p class="pct"><span data-num="95">95</span><small>%</small></p>
+        <p>当院での歯周病治療の約95%が、外科処置を行わない保存的療法での治療です。歯周ポケットが6mm以上あったとしても、歯ブラシがきちんとでき、炎症が起こりにくい状態になれば、外科処置を行うことなく定期的なメンテナンスのみで治療します。</p>
+        <ul>
+          <li>丁寧なブラッシング（患者様にて行う）</li>
+          <li>超音波で、歯周ポケット内の細菌の集合体であるバイオフィルムを破壊</li>
+          <li>徹底した洗浄</li>
+        </ul>
+        <p>ある程度きちんとした歯ブラシができているにも関わらず、歯周ポケットから排膿や出血があり、たびたび腫れを繰り返す場合は、外科処置を施す場合もあります。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="care">
+  <div class="wrap">
+    <p class="lab">歯周病のメンテナンス</p>
+    <h2 class="h2" data-split>治療のあとも、<br>定期的に通っていただく理由</h2>
+    <div class="stg">
+      <div data-rv><b>1次予防的メンテナンス</b><small>健康歯肉〜軽度歯肉炎</small><p>歯周病の初期発生を予防する。</p></div>
+      <div data-rv><b>2次予防的メンテナンス</b><small>歯肉炎〜軽度歯周炎</small><p>歯周治療後、歯肉をもとの正常な状態に戻し、再発を防止する。</p></div>
+      <div data-rv><b>3次予防的メンテナンス</b><small>重度歯周炎</small><p>歯周病の進行、増悪を軽減ないし遅らせる。</p></div>
+    </div>
+    <div class="pc">
+      <div data-rv>
+        <h3 class="h2" style="font-size:clamp(1.4rem,2.6vw,1.9rem)">プラークコントロール</h3>
+        <p class="lead">歯周病の原因は、細菌とその産生物の塊であるプラークです。このプラークを除去することをプラークコントロールといい、しっかり行うことで歯周病の進行を抑えることができます。</p>
+        <dl class="bars" id="bars">
+          <div><dt>歯ブラシのみ<b>約60%</b></dt><dd><i data-w=".6"></i></dd></div>
+          <div><dt>歯ブラシ＋歯間清掃用具<b>約95%</b></dt><dd><i data-w=".95"></i></dd></div>
+        </dl>
+        <p style="margin:0;font-size:.85rem;color:var(--mut)">清掃できるプラークの割合</p>
+      </div>
+      <div data-rv>
+        <h3 class="h2" style="font-size:clamp(1.4rem,2.6vw,1.9rem)">ふたつのケアで防ぐ</h3>
+        <div class="sp">
+          <div><b>セルフケア</b><p>歯肉の縁より上のプラークを、患者さん自身がきれいにすること。</p></div>
+          <div><b>プロフェッショナルケア</b><p>歯肉の縁より下、歯周ポケット内の歯石やプラークを歯科医院で除去すること。</p></div>
+        </div>
+        <p style="margin:1rem 0 0">両者のプラークコントロールで、歯周病の進行を防ぐことが出来ます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec hb" id="habits">
+  <div class="wrap">
+    <p class="lab">生活習慣病としての歯周病</p>
+    <h2 class="h2" data-split>歯周病は、<br>自分で予防できる病気です</h2>
+    <p class="lead" data-rv>きちんとした歯磨きを習慣にすることが最も重要ですが、その他に食習慣、喫煙、ストレスなどが歯周病の発症と進行に影響を及ぼします。</p>
+    <ul class="hb-l">
+      <li data-rv><b>砂糖</b><p>口の中の細菌が砂糖を栄養に、歯の表面にネバネバしたプラークを形成し、付着させます。</p></li>
+      <li data-rv><b>柔らかい食べ物</b><p>調理加工された食物は軟らかく自浄性が悪いため、歯の表面に停滞しやすく、細菌の栄養分やすみ家になります。</p></li>
+      <li data-rv><b>飲酒</b><p>直接結びつきませんが、夜の飲酒により歯磨きが不規則になったり、さぼったりする原因になります。</p></li>
+      <li data-rv><b>喫煙</b><p>歯肉の血管に影響を及ぼし、歯周病にかかりやすくしたり、悪化させたりします。</p></li>
+      <li data-rv><b>ストレス</b><p>生活のリズムを乱すことで免疫力の低下をまねき、歯周病を発生させたり、悪化させると考えられます。</p></li>
+    </ul>
+    <p class="hb-n" data-rv><b>食生活の改善が必要です</b>生活習慣の中で最も歯周病と関連しているのは食事です。まず食習慣の見直しが、歯周病にならない為の第一歩と言えるでしょう。</p>
+  </div>
+</section>
+
+<section class="sec" id="implant">
+  <div class="wrap im">
+    <div>
+      <p class="lab">インプラント治療</p>
+      <p class="im-q" data-rv>あくまでも、<br><em>歯周治療の延長線上に</em><br>インプラント治療が<br>あります。</p>
+    </div>
+    <div class="im-b" data-rv>
+      <p>今も昔も、抜歯原因の第一位は歯周病のダメージによるものです。当院ではまず第一に歯周治療を行い、歯を保存します。不幸にも歯を失ったり、保存不可能と判断した場合は説明をし、ご理解いただいたうえで抜歯し、インプラント治療を行っています。</p>
+      <div class="im-y"><div><b>1990年代</b><small>インプラント治療を開始</small></div><div><b>20年</b><small>当初の方も問題なく使用</small></div></div>
+      <p>1990年代のアメリカ歯周病学会の治療指針でインプラント治療が採用され、当院でもこの頃よりインプラント治療を始めました。インプラント治療についての詳しい内容は、直接お問い合わせください。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec dr" id="doctor">
+  <div class="wrap">
+    <p class="lab">院長紹介</p>
+    <h2 class="h2" data-split>大学で歯周治療学を<br>専門に学んだ院長です</h2>
+    <div class="dr-g">
+      <div>
+        <div class="dr-ph" data-rv="ph"><img src="img/director.webp" width="575" height="431" alt="院長 木村喜保" loading="lazy"></div>
+        <p class="dr-nm">院長<b>木村 喜保</b></p>
+      </div>
+      <div class="dr-b" data-rv>
+        <p>現在、当院では重度歯周炎の治療を終了した約千名の患者様が、メンテナンス治療で定期的に通院して頂いております。</p>
+        <dl class="tl">
+          <div><dt>1977年</dt><dd>東京医科歯科大学歯学部 卒業</dd></div>
+          <div><dt>1981年</dt><dd>東京医科歯科大学歯学部 大学院（歯周治療学）修了<br>東京医科歯科大学 文部教官助手（歯学部 第二保存）</dd></div>
+          <div><dt>1983年</dt><dd>第二保存科医局長 兼 保存科総医局長（〜1984年）</dd></div>
+          <div><dt>1985年</dt><dd>木村歯科医院 院長</dd></div>
+          <div><dt>2014年</dt><dd>東京医科歯科大学 臨床教授</dd></div>
+          <div><dt>2015年</dt><dd>松本歯科大学 歯内療法学 非常勤講師</dd></div>
+        </dl>
+        <p class="soc"><b>学位</b>　博士歯学<br><b>所属学会</b>　日本歯周病学会（1977年〜）・日本障害者歯科学会（2014年〜）</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="hours">
+  <div class="wrap">
+    <p class="lab">診療時間・アクセス</p>
+    <h2 class="h2" data-split>狭山ヶ丘駅から、<br>歩いて4分です</h2>
+    <div class="tbl-w" data-rv>
+      <table class="hrs">
+        <thead><tr><th scope="col">受付時間</th><th scope="col">月</th><th scope="col">火</th><th scope="col">水</th><th scope="col">木</th><th scope="col">金</th><th scope="col">土</th><th scope="col">日・祝</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><b>午前</b>9:15〜12:30</th><td class="o">●</td><td class="o">●</td><td class="o">●</td><td class="x">休</td><td class="o">●</td><td class="o">●</td><td class="x">休</td></tr>
+          <tr><th scope="row"><b>午後</b>14:30〜18:30</th><td class="o">●</td><td class="o">●</td><td class="o">●</td><td class="x">休</td><td class="o">●</td><td class="o">●</td><td class="x">休</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="hrs-n">休診日：木曜・日曜・祝日　／　診療内容：一般歯科・歯周病治療</p>
+    <div class="ac">
+      <div data-rv>
+        <dl class="ac-d">
+          <div><dt>医院名</dt><dd>木村歯科医院</dd></div>
+          <div><dt>所在地</dt><dd>〒359-1161<br>埼玉県所沢市狭山ケ丘1-3005-15</dd></div>
+          <div><dt>電話</dt><dd><a class="ac-tel" href="tel:0429497335">04-2949-7335</a></dd></div>
+          <div><dt>院長</dt><dd>木村 喜保</dd></div>
+        </dl>
+        <ul class="st">
+          <li>西武池袋線 狭山ヶ丘駅<b>250m・徒歩4分</b></li>
+          <li>西武池袋線 武蔵藤沢駅<b>1km・徒歩17分</b></li>
+          <li>西武池袋線 小手指駅<b>3km</b></li>
+          <li>西武新宿線 入曽駅<b>3km</b></li>
+          <li>西武狭山線 西武球場前駅<b>4km</b></li>
+        </ul>
+        <div class="ac-b">
+          <a class="btn" href="tel:0429497335"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>電話で予約する</a>
+          <a class="btn ln" href="https://ssl.haisha-yoyaku.jp/s8957758/login/serviceAppoint/index?SITE_CODE=hp" target="_blank" rel="noopener">ネット予約（EPARK歯科）</a>
+        </div>
+      </div>
+      <div data-rv>
+        <div class="map" id="map" data-src="https://www.google.com/maps?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E6%89%80%E6%B2%A2%E5%B8%82%E7%8B%AD%E5%B1%B1%E3%82%B1%E4%B8%981-3005-15&amp;output=embed"></div>
+        <div class="ac-ph">
+          <div><img src="img/building.webp" width="518" height="300" alt="木村歯科医院の外観" loading="lazy"></div>
+          <div><img src="img/room.webp" width="480" height="205" alt="木村歯科医院の診療室" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <b>木村歯科医院</b>
+    <p>〒359-1161 埼玉県所沢市狭山ケ丘1-3005-15　TEL 04-2949-7335</p>
+    <p class="dis">このページは、木村歯科医院の以前の公式サイト（2023年まで公開）の文章と写真をもとにした、非公式のデザイン提案（デモ）です。医院とは関係のない第三者が作りました。診療時間などは変わっている場合があります。受診の前に、お電話でご確認ください。</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var G = window.gsap, reduce = matchMedia("(prefers-reduced-motion: reduce)").matches, MOB = matchMedia("(max-width:760px)").matches;
+  var $ = function(s, r){ return (r || document).querySelector(s); }, $$ = function(s, r){ return [].slice.call((r || document).querySelectorAll(s)); };
+  var fmt = function(n){ return Math.round(n).toLocaleString("en-US"); };
+  var hd = $("#hd"), lenis = null;
+
+  /* smooth scroll; turning the wheel the other way eases round instead of stopping dead */
+  if (G && window.Lenis && !reduce){
+    lenis = new Lenis({lerp: .14, smoothWheel: true});
+    var lastDir = 0;
+    addEventListener("wheel", function(e){
+      var d = e.deltaY > 0 ? 1 : e.deltaY < 0 ? -1 : 0;
+      if (d && lastDir && d !== lastDir) lenis.targetScroll = lenis.animatedScroll + (lenis.velocity || 0) * 2;
+      if (d) lastDir = d;
+    }, {passive: true, capture: true});
+    lenis.on("scroll", tick);
+    G.ticker.add(function(t){ lenis.raf(t * 1000); });
+    G.ticker.lagSmoothing(0);
+  }
+  addEventListener("scroll", tick, {passive: true});
+  addEventListener("resize", tick);
+
+  /* menu */
+  var np = $("#np"), burger = $("#burger");
+  function openMenu(){ np.classList.add("open"); burger.setAttribute("aria-expanded", "true"); if (lenis) lenis.stop(); document.documentElement.style.overflow = "hidden"; setTimeout(function(){ $("#npX").focus(); }, 50); }
+  function closeMenu(){ if (!np.classList.contains("open")) return; np.classList.remove("open"); burger.setAttribute("aria-expanded", "false"); if (lenis) lenis.start(); document.documentElement.style.overflow = ""; burger.focus({preventScroll: true}); }
+  burger.addEventListener("click", openMenu);
+  $("#npX").addEventListener("click", closeMenu);
+  addEventListener("keydown", function(e){ if (e.key === "Escape") closeMenu(); });
+
+  $$('a[href^="#"]').forEach(function(a){
+    a.addEventListener("click", function(e){
+      var id = a.getAttribute("href"), el = id.length > 1 && id !== "#top" ? $(id) : null;
+      if (id !== "#top" && !el) return;
+      e.preventDefault();
+      var wasOpen = np.classList.contains("open"); closeMenu();
+      var off = -hd.offsetHeight + 1;
+      setTimeout(function(){
+        if (lenis) lenis.scrollTo(el || 0, {offset: el ? off : 0, duration: 1.1});
+        else scrollTo({top: el ? el.getBoundingClientRect().top + scrollY + off : 0, behavior: reduce ? "auto" : "smooth"});
+      }, wasOpen ? 120 : 0);
+    });
+  });
+
+  /* split headings into letters */
+  $$("[data-split]").forEach(function(h){
+    (function walk(n){
+      [].slice.call(n.childNodes).forEach(function(c){
+        if (c.nodeType === 3){
+          var f = document.createDocumentFragment();
+          c.textContent.split("").forEach(function(ch){ var s = document.createElement("span"); s.className = "ch"; s.textContent = ch; f.appendChild(s); });
+          n.replaceChild(f, c);
+        } else if (c.nodeType === 1 && c.tagName !== "BR") walk(c);
+      });
+    })(h);
+    h.setAttribute("aria-label", h.textContent);
+  });
+
+  /* one-way motion: plays by itself once the top of the thing comes up past the line while scrolling down,
+     never runs backwards, and is set back only after the thing has gone off the bottom of the screen */
+  var items = [];
+  function oneWay(el, tl, line){ tl.pause(0); items.push({el: el, tl: tl, line: line || .88, on: false}); }
+  function tick(){
+    var vh = innerHeight;
+    for (var i = 0; i < items.length; i++){
+      var it = items[i], top = it.el.getBoundingClientRect().top;
+      if (!it.on && top < vh * it.line){ it.on = true; it.tl.restart(true); }
+      else if (it.on && top > vh + 40){ it.on = false; it.tl.pause(0); }
+    }
+    hd.classList.toggle("sc", scrollY > 8);
+  }
+
+  if (G && !reduce){
+    var KY = MOB ? .55 : 1;
+    $$("[data-split]").forEach(function(h){
+      oneWay(h, G.timeline().fromTo(h.querySelectorAll(".ch"), {y: "0.55em", opacity: 0}, {y: 0, opacity: 1, duration: .9, ease: "power3.out", stagger: .04}), .9);
+    });
+    $$("[data-rv]").forEach(function(el){
+      var k = el.getAttribute("data-rv"), tl = G.timeline();
+      if (k === "ph"){
+        var im = el.querySelector("img");
+        tl.fromTo(el, {opacity: 1, clipPath: "inset(100% 0% 0% 0%)"}, {clipPath: "inset(0% 0% 0% 0%)", duration: 1.25, ease: "power3.inOut"}, 0);
+        if (im) tl.fromTo(im, {scale: 1.14}, {scale: 1, duration: 1.7, ease: "power3.out"}, 0);
+      } else tl.fromTo(el, {opacity: 0, y: 44 * KY}, {opacity: 1, y: 0, duration: 1, ease: "power3.out"});
+      oneWay(el, tl, .9);
+    });
+    [".nums .wrap", ".stg", ".hb-l"].forEach(function(sel){
+      var box = $(sel); if (!box) return;
+      items.forEach(function(it){ if (it.el.parentNode === box){ var n = [].indexOf.call(box.children, it.el); it.tl.delay(n * (MOB ? .08 : .13)); } });
+    });
+    $$("[data-num]").forEach(function(s){
+      var to = +s.getAttribute("data-num"), plain = s.hasAttribute("data-plain"), from = plain ? to - 40 : 0, o = {v: from};
+      oneWay(s, G.timeline().fromTo(o, {v: from}, {v: to, duration: 1.5, ease: "power2.out", onUpdate: function(){ var v = o.v >= to ? to : (to >= 1000 && !plain ? Math.round(o.v / 10) * 10 : o.v); s.textContent = plain ? Math.round(v) : fmt(v); }}), .9);
+    });
+    // the line down the treatment steps draws itself, and the bracket follows
+    oneWay($("#steps"), G.timeline().fromTo("#steps .ln", {scaleY: 0}, {scaleY: 1, duration: 1.6, ease: "power2.inOut"}).fromTo("#steps li", {opacity: 0, x: -12}, {opacity: 1, x: 0, duration: .6, stagger: .16, ease: "power2.out"}, 0).fromTo("#brk", {opacity: 0, x: -10}, {opacity: 1, x: 0, duration: .7, ease: "power2.out"}, 1.1), .85);
+    // plaque bars fill
+    oneWay($("#bars"), G.timeline().fromTo("#bars i", {scaleX: 0}, {scaleX: function(i, el){ return +el.getAttribute("data-w"); }, duration: 1.3, ease: "power3.out", stagger: .25}), .9);
+  } else {
+    $$("[data-rv]").forEach(function(el){ el.style.opacity = 1; });
+    $$("#bars i").forEach(function(i){ i.style.transform = "scaleX(" + i.getAttribute("data-w") + ")"; });
+  }
+
+  /* bracket beside steps 3 to 6 */
+  function brk(){ var a = $("#stA"), b = $("#stB"), box = $(".fl-box"), r = box.getBoundingClientRect(), ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect(), k = $("#brk"); k.style.top = (ra.top - r.top + 12) + "px"; k.style.height = (rb.top - ra.top + rb.height * .55 - 12) + "px"; }
+  brk(); addEventListener("resize", brk); if (document.fonts) document.fonts.ready.then(brk);
+
+  /* map loads only when the access part is near */
+  var map = $("#map"), mapOn = false;
+  function loadMap(){ if (mapOn) return; mapOn = true; var f = document.createElement("iframe"); f.title = "木村歯科医院の地図"; f.loading = "lazy"; f.referrerPolicy = "no-referrer-when-downgrade"; f.src = map.getAttribute("data-src"); map.appendChild(f); }
+  if ("IntersectionObserver" in window){ new IntersectionObserver(function(es, io){ if (es[0].isIntersecting){ loadMap(); io.disconnect(); } }, {rootMargin: "600px 0px"}).observe(map); } else loadMap();
+
+  /* hero: the photos slide sideways by themselves */
+  (function(){
+    var track = $("#heroTrack"), ph = $("#heroPh"), btns = $$("#heroProg button"), no = $("#heroNo"), tt = $("#heroT"), n = btns.length, cur = 0, run = null, fill = null;
+    track.appendChild(track.children[0].cloneNode(true));
+    var clone = track.lastElementChild.querySelector("img"); clone.alt = ""; clone.removeAttribute("fetchpriority"); track.lastElementChild.setAttribute("aria-hidden", "true");
+    var slides = $$(".hero-sl", track), D = 6;
+    function bars(){ btns.forEach(function(b, i){ var f = $("b", b); if (G) G.set(f, {scaleX: i < cur ? 1 : 0}); else f.style.transform = "scaleX(" + (i < cur ? 1 : 0) + ")"; b.setAttribute("aria-current", i === cur ? "true" : "false"); }); no.textContent = "0" + (cur + 1); tt.textContent = slides[cur].getAttribute("data-t"); }
+    function go(i, quick){
+      if (!G){ cur = (i + n) % n; track.style.transform = "translateX(" + (-100 * cur) + "%)"; bars(); return; }
+      if (fill) fill.kill(); if (run) run.kill();
+      var target = i, wrap = false;
+      if (i >= n){ target = n; wrap = true; } else if (i < 0){ G.set(track, {xPercent: -100 * n}); target = n - 1; }
+      var img = slides[target].querySelector("img");
+      G.fromTo(img, {scale: 1.08}, {scale: 1, duration: D + 1.4, ease: "none", overwrite: true});
+      run = G.to(track, {xPercent: -100 * target, duration: quick || reduce ? 0 : 1.25, ease: "power3.inOut", onComplete: function(){ if (wrap) G.set(track, {xPercent: 0}); }});
+      cur = wrap ? 0 : target;
+      bars();
+      if (!reduce) fill = G.fromTo($("b", btns[cur]), {scaleX: 0}, {scaleX: 1, duration: D, ease: "none", delay: quick ? 0 : .6, onComplete: function(){ go(cur + 1); }});
+    }
+    btns.forEach(function(b, i){ b.addEventListener("click", function(){ go(i); }); });
+    var sx = null, sy = 0;
+    ph.addEventListener("touchstart", function(e){ sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, {passive: true});
+    ph.addEventListener("touchend", function(e){ if (sx === null) return; var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; sx = null; if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) go(cur + (dx < 0 ? 1 : -1)); }, {passive: true});
+    go(0, true);
+  })();
+
+  /* periodontal pocket: choosing a stage moves the gum, bone and probe */
+  (function(){
+    var S = [
+      {mm: "—", bone: 0, gum: 0, probe: 0, red: "#f0b5ab", calc: 0,
+       html: '<h3>健康な歯周組織</h3><p>歯ぐき（歯肉）が歯にしっかり寄り添い、歯を支える骨も保たれている状態です。歯周病は、歯の表面に付着したプラークの中の細菌から始まります。</p>'},
+      {mm: "—", bone: 0, gum: -6, probe: 14, red: "#e98d80", calc: 0,
+       html: '<h3>歯肉炎</h3><p>炎症が、歯ぐきの表面の歯肉組織内にとどまっている状態です。</p><p>歯肉炎や軽度歯周炎は、歯ブラシとスケーリングで治ります。</p>'},
+      {mm: "4mm以上", bone: 30, gum: 12, probe: 40, red: "#e07c6e", calc: .6,
+       html: '<span class="tag">歯周ポケット 4mm以上</span><h3>歯周炎（歯槽膿漏）</h3><p>炎症が顎の骨まで達している状態です。歯周ポケットが4mm以上になると、その内部に空気を必要としない嫌気性菌が発生し、炎症を起こすことで歯周病は発症します。</p><p>症状が進行すると歯を支える骨が無くなってしまう為、歯がぐらつき、自然に脱落してしまう事もあります。</p>'},
+      {mm: "6mm以上", bone: 72, gum: 30, probe: 66, red: "#d8685a", calc: 1,
+       html: '<span class="tag">歯周ポケット 6mm以上</span><h3>重度歯周病</h3><p>歯槽骨の破壊がかなり進んでいる状態です。歯や根には多量の歯垢や歯石が付着し、歯肉は発赤・腫脹し、歯周ポケットからは排膿や出血が見られます。</p><p>支えを失った歯は前後左右だけでなく上下にも揺れ、噛むと痛くて物が噛めないようになってしまいます。</p>'}
+    ];
+    var seg = $("#segP"), txt = $("#pkT"), mm = $("#pkMm"), cur = -1;
+    function bar(){ var on = $('[aria-pressed="true"]', seg), b = $(".bar", seg); b.style.width = on.offsetWidth + "px"; b.style.transform = "translateX(" + on.offsetLeft + "px)"; }
+    function show(i, quick){
+      if (i === cur) return; cur = i; var s = S[i], d = quick || !G || reduce ? 0 : .9;
+      if (G){
+        G.to("#pkBone", {y: s.bone, duration: d, ease: "power3.inOut"});
+        G.to("#pkBoneL", {y: s.bone, duration: d, ease: "power3.inOut"});
+        G.to("#pkGum", {y: s.gum, duration: d, ease: "power3.inOut"});
+        G.to("#pkGumP", {fill: s.red, duration: d});
+        G.to("#pkProbe", {y: s.probe, duration: d, ease: "power3.inOut", delay: d ? .1 : 0});
+        G.to("#pkCalc", {opacity: s.calc, duration: d});
+        if (d){ G.fromTo(txt, {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: .5, ease: "power2.out"}); }
+      } else {
+        $("#pkBone").setAttribute("transform", "translate(0 " + s.bone + ")"); $("#pkBoneL").setAttribute("transform", "translate(0 " + s.bone + ")");
+        $("#pkGum").setAttribute("transform", "translate(0 " + s.gum + ")"); $("#pkProbe").setAttribute("transform", "translate(0 " + s.probe + ")");
+        $("#pkGumP").setAttribute("fill", s.red); $("#pkCalc").setAttribute("opacity", s.calc);
+      }
+      txt.innerHTML = s.html; mm.textContent = s.mm;
+    }
+    $$("button", seg).forEach(function(b){ b.addEventListener("click", function(){ $$("button", seg).forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); bar(); show(+b.getAttribute("data-v")); }); });
+    bar(); show(0, true);
+    addEventListener("resize", bar); if (document.fonts) document.fonts.ready.then(bar);
+  })();
+
+  /* symptom check */
+  (function(){
+    var bs = $$("#ck button"), n = $("#ckN"), msg = $("#ckMsg");
+    bs.forEach(function(b){ b.addEventListener("click", function(){
+      b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") === "true" ? "false" : "true");
+      var c = bs.filter(function(x){ return x.getAttribute("aria-pressed") === "true"; }).length;
+      n.innerHTML = c + "<small>/ 7</small>"; msg.setAttribute("data-on", c ? "1" : "0");
+      if (G && !reduce) G.fromTo(n, {scale: 1.25}, {scale: 1, duration: .45, ease: "back.out(3)"});
+    }); });
+  })();
+
+  tick();
+  addEventListener("load", tick);
+})();
+</script>
+</body>
+</html>
